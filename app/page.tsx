@@ -8,14 +8,14 @@ type Product = { id: number; name: string; category: string; price: number; imag
 
 const products: Product[] = [
   { id: 1, name: 'Solene Arc Lamp', category: 'Lighting', price: 18500, image: 'https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=900&q=85', tag: 'Featured' },
-  { id: 2, name: 'Mira Travertine Tray', category: 'Objects', price: 7200, image: 'https://images.unsplash.com/photo-1610701596007-11502861dcfa?auto=format&fit=crop&w=900&q=85' },
+  { id: 2, name: 'Mira Travertine Tray', category: 'Objects', price: 7200, image: 'https://i.pinimg.com/1200x/28/eb/1c/28eb1cbc7bdb330c8136d96b186eac70.jpg' },
   { id: 3, name: 'Arden Framed Print', category: 'Wall Art', price: 12800, image: 'https://images.unsplash.com/photo-1577083552431-6e5fd01aa342?auto=format&fit=crop&w=900&q=85', tag: 'New' },
   { id: 4, name: 'Cora Oak Mirror', category: 'Mirrors', price: 24000, image: 'https://images.unsplash.com/photo-1618220179428-22790b461013?auto=format&fit=crop&w=900&q=85' },
-  { id: 5, name: 'Noma Sculptural Vase', category: 'Objects', price: 6800, image: 'https://images.unsplash.com/photo-1581783898377-1c85bf937427?auto=format&fit=crop&w=900&q=85' },
+  { id: 5, name: 'Noma Sculptural Vase', category: 'Objects', price: 6800, image: 'https://i.pinimg.com/1200x/29/54/71/29547139c5cf163757bcb9a7bb6fd9b4.jpg' },
   { id: 6, name: 'Linea Wall Sconce', category: 'Lighting', price: 15400, image: 'https://images.unsplash.com/photo-1540932239986-30128078f3c5?auto=format&fit=crop&w=900&q=85' },
-  { id: 7, name: 'Sculptural Ceramic Vase', category: 'Objects', price: 7400, image: 'https://images.unsplash.com/photo-1784651859104-0b7c6c935693?auto=format&fit=max&w=1200&q=85', tag: 'Demo' },
+  { id: 7, name: 'Sculptural Ceramic Vase', category: 'Objects', price: 7400, image: 'https://i.pinimg.com/736x/bb/04/0b/bb040bf712a156fdccff06e6d99d9bc0.jpg', tag: 'Demo' },
   { id: 8, name: 'Decorative Dried-Flower Vase', category: 'Objects', price: 6200, image: 'https://images.unsplash.com/photo-1784651859104-0b7c6c935693?auto=format&fit=max&w=1200&q=85', tag: 'Demo' },
-  { id: 9, name: 'Minimal White Display Vase', category: 'Objects', price: 5600, image: 'https://images.unsplash.com/photo-1784653547822-339fd4ae08a1?auto=format&fit=max&w=1200&q=85', tag: 'Demo' },
+  { id: 9, name: 'Minimal White Display Vase', category: 'Objects', price: 5600, image: 'https://i.pinimg.com/736x/24/71/c0/2471c027664c1e190faf4bc4b0d647d9.jpg', tag: 'Demo' },
   { id: 10, name: 'Decorative Glass Candle Holder', category: 'Objects', price: 3200, image: 'https://images.unsplash.com/photo-1616431629879-af0e95bf9f88?auto=format&fit=max&w=1200&q=85', tag: 'Demo' },
   { id: 11, name: 'Carved Wooden Sculpture', category: 'Objects', price: 11800, image: 'https://images.unsplash.com/photo-1778983566490-bb66d0f21da4?auto=format&fit=max&w=1200&q=85', tag: 'Demo' },
   { id: 12, name: 'Decorative Spiral Mirror', category: 'Mirrors', price: 21500, image: 'https://images.unsplash.com/photo-1785689552474-f4a396463499?auto=format&fit=max&w=1200&q=85', tag: 'Demo' },
@@ -28,7 +28,7 @@ const products: Product[] = [
   { id: 19, name: 'Natural Wood Decorative Tray', category: 'Objects', price: 4300, image: 'https://images.unsplash.com/photo-1730112636370-991b05c45d4b?auto=format&fit=max&w=1200&q=85', tag: 'Demo' },
   { id: 20, name: 'Editorial Console Display', category: 'Objects', price: 11200, image: 'https://images.unsplash.com/photo-1784651859174-d7e6f802d54e?auto=format&fit=max&w=1200&q=85', tag: 'Demo' },
   { id: 21, name: 'Modern Decorative Object', category: 'Objects', price: 5100, image: 'https://images.unsplash.com/photo-1773516035232-d877572670bb?auto=format&fit=max&w=1200&q=85', tag: 'Demo' },
-  { id: 22, name: 'Wooden Interior Display Piece', category: 'Objects', price: 8700, image: 'https://images.unsplash.com/photo-1783018563065-2e6a1f9c6f68?auto=format&fit=max&w=1200&q=85', tag: 'Demo' },
+  { id: 22, name: 'Wooden Interior Display Piece', category: 'Objects', price: 8700, image: 'https://i.pinimg.com/736x/b1/59/c7/b159c797936ecf1b2967e0403bd07f55.jpg', tag: 'Demo' },
   { id: 23, name: 'Elegant Vase & Table Display', category: 'Objects', price: 9600, image: 'https://images.unsplash.com/photo-1784653547334-cde9fdbbed08?auto=format&fit=max&w=1200&q=85', tag: 'Demo' },
   { id: 24, name: 'Warm Wood & Mirror Interior Accent', category: 'Objects', price: 10600, image: 'https://images.unsplash.com/photo-1771775529036-2a9dc65ca54b?auto=format&fit=max&w=1200&q=85', tag: 'Demo' },
 ]
