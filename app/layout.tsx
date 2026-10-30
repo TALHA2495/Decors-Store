@@ -3,7 +3,7 @@ import type { Metadata, Viewport } from 'next'
 import './globals.css'
 
 export const metadata: Metadata = {
-  title: 'Form & Fibre — Objects for considered spaces',
+  title: 'N&N International — Objects for considered spaces',
   description: 'A quiet collection of functional objects, sculptural forms and warm light for considered spaces.',
   generator: 'v0.app',
   icons: {
